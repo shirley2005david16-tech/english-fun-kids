@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>English Fun Kids</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+        PORTADA
+============================ -->
+
+<header>
+
+<div class="hero">
+
+<div class="hero-text">
+
+<h1>📚 English Fun Kids</h1>
+
+<h2>Learn English while Playing!</h2>
+
+<p>
+
+Una aplicación educativa interactiva diseñada para que los niños de primaria aprendan inglés mediante imágenes, sonidos, videos, juegos y actividades multimedia.
+
+</p>
+
+<a href="#vocabulario" class="btn">
+
+Comenzar Ahora 🚀
+
+</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="images/kids.png" alt="Niños aprendiendo inglés">
+
+</div>
+
+</div>
+
+</header>
+
+<!-- ===========================
+            MENÚ
+============================ -->
+
+<nav>
+
+<a href="#inicio">🏠 Inicio</a>
+
+<a href="#vocabulario">📚 Vocabulario</a>
+
+<a href="#video">🎥 Video</a>
+
+<a href="#juegos">🎮 Juegos</a>
+
+<a href="#recompensas">🏆 Recompensas</a>
+
+</nav>
+
+<!-- ===========================
+           BIENVENIDA
+============================ -->
+
+<section id="inicio">
+
+<h2>Bienvenido</h2>
+
+<p>
+
+English Fun Kids es una aplicación multimedia desarrollada para que los niños aprendan inglés de forma divertida mediante imágenes, sonidos, videos y juegos interactivos.
+
+</p>
+
+</section>
+
+<!-- ===========================
+        VOCABULARIO
+============================ -->
+
+<section id="vocabulario">
+
+<h2>📚 Vocabulary</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="images/apple.png">
+
+<h3>🍎 Apple</h3>
+
+<audio controls>
+
+<source src="audio/apple.mp3" type="audio/mpeg">
+
+</audio>
+
+</div>
+
+<div class="card">
+
+<img src="images/cat.png">
+
+<h3>🐱 Cat</h3>
+
+<audio controls>
+
+<source src="audio/cat.mp3" type="audio/mpeg">
+
+</audio>
+
+</div>
+
+<div class="card">
+
+<img src="images/dog.png">
+
+<h3>🐶 Dog</h3>
+
+<audio controls>
+
+<source src="audio/dog.mp3" type="audio/mpeg">
+
+</audio>
+
+</div>
+
+<div class="card">
+
+<img src="images/house.png">
+
+<h3>🏠 House</h3>
+
+<audio controls>
+
+<source src="audio/house.mp3" type="audio/mpeg">
+
+</audio>
+
+</div>
+
+<div class="card">
+
+<img src="images/ball.png">
+
+<h3>⚽ Ball</h3>
+
+<audio controls>
+
+<source src="audio/ball.mp3" type="audio/mpeg">
+
+</audio>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+          VIDEO
+============================ -->
+
+<section id="video">
+
+<h2>🎥 Video Educativo</h2>
+
+<p>
+
+Observa el siguiente video y practica la pronunciación.
+
+</p>
+
+<br>
+
+<video controls>
+
+<source src="video/video.mp4" type="video/mp4">
+
+</video>
+
+</section>
+<!-- ===========================
+        JUEGOS INTERACTIVOS
+============================ -->
+
+<section id="juegos">
+
+<h2>🎮 Juegos Interactivos</h2>
+
+<p>
+
+Practica el vocabulario jugando y gana estrellas.
+
+</p>
+
+<div class="games">
+
+<!-- Juego Memoria -->
+
+<div class="game-card">
+
+<h3>🃏 Juego de Memoria</h3>
+
+<p>Encuentra las parejas iguales.</p>
+
+<button onclick="mostrarJuego('memoria')">
+
+Jugar
+
+</button>
+
+</div>
+
+<!-- Juego Unir -->
+
+<div class="game-card">
+
+<h3>🍎 Une la Imagen</h3>
+
+<p>Relaciona la palabra con la imagen correcta.</p>
+
+<button onclick="mostrarJuego('unir')">
+
+Jugar
+
+</button>
+
+</div>
+
+<!-- Juego Completar -->
+
+<div class="game-card">
+
+<h3>✍ Completa la Palabra</h3>
+
+<p>Completa correctamente la palabra.</p>
+
+<button onclick="mostrarJuego('completar')">
+
+Jugar
+
+</button>
+
+</div>
+
+<!-- Juego Quiz -->
+
+<div class="game-card">
+
+<h3>✔ Quiz</h3>
+
+<p>Selecciona la respuesta correcta.</p>
+
+<button onclick="mostrarJuego('quiz')">
+
+Jugar
+
+</button>
+
+</div>
+
+</div>
+
+<div id="zonaJuego">
+
+<!-- AQUÍ APARECERÁN LOS JUEGOS -->
+
+</div>
+
+</section>
+
+<!-- ===========================
+       RECOMPENSAS
+============================ -->
+
+<section id="recompensas">
+
+<h2>🏆 Recompensas</h2>
+
+<p>
+
+Cada juego completado correctamente te otorgará una estrella.
+
+</p>
+
+<div class="stars">
+
+⭐ ⭐ ⭐ ⭐ ⭐
+
+</div>
+
+<div class="medalla">
+
+🏅
+
+</div>
+
+<h3>
+
+¡Excelente trabajo!
+
+</h3>
+
+<p>
+
+Continúa practicando para convertirte en un experto en inglés.
+
+</p>
+
+</section>
+<!-- ===========================
+          PIE DE PÁGINA
+============================ -->
+
+<footer>
+
+<div class="footer-contenido">
+
+<h3>📚 English Fun Kids</h3>
+
+<p>
+
+Aplicación educativa multimedia desarrollada para el aprendizaje del idioma inglés en niños de primaria.
+
+</p>
+
+<p>
+
+🎧 Contenido multimedia:
+Imágenes • Audios • Video • Juegos Interactivos
+
+</p>
+
+<p>
+
+💙 Desarrollado como proyecto académico.
+
+</p>
+
+<p>
+
+© 2026 English Fun Kids | Todos los derechos reservados.
+
+</p>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
